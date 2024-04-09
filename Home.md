@@ -1,22 +1,27 @@
-# x-crawl · [![npm](https://img.shields.io/npm/v/x-crawl.svg)](https://www.npmjs.com/package/x-crawl) [![GitHub license](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/coder-hxl/x-crawl/blob/main/LICENSE)
+# x-crawl · [![npm](https://img.shields.io/npm/v/x-crawl.svg)](https://www.npmjs.com/package/x-crawl) [![NPM Downloads](https://img.shields.io/npm/dt/x-crawl)](https://www.npmjs.com/package/x-crawl) [![GitHub license](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/coder-hxl/x-crawl/blob/main/LICENSE)
 
-English | [简体中文](https://github.com/coder-hxl/x-crawl/blob/main/docs/cn.md)
+[English](https://coder-hxl.github.io/x-crawl) | [简体中文](https://coder-hxl.github.io/x-crawl/cn)
 
-x-crawl is a flexible Node.js multifunctional crawler library. Flexible usage and numerous functions can help you quickly, safely, and stably crawl pages, interfaces, and files.
+x-crawl is a flexible Node.js AI-assisted crawler library. Flexible usage and powerful AI assistance functions make crawler work more efficient, intelligent and convenient.
 
-> If you also like x-crawl, you can give [x-crawl repository](https://github.com/coder-hxl/x-crawl) a star to support it, thank you for your support!
+It consists of two parts:
+
+Crawler: It consists of a crawler API and various functions that can work normally even without relying on AI.
+AI: Currently based on the large AI model provided by OpenAI, AI simplifies many tedious operations.
+
+> If you find x-crawl helpful, or you like x-crawl, you can give [x-crawl repository](https://github.com/coder-hxl/x-crawl) a like on GitHub A star. Your support is the driving force for our continuous improvement! thank you for your support!
 
 ## Features
 
-- **🔥 Asynchronous Synchronous** - Just change the mode property to toggle asynchronous or synchronous crawling mode.
-- **⚙️ Multiple purposes** - It can crawl pages, crawl interfaces, crawl files and poll crawls to meet the needs of various scenarios.
-- **🖋️ Flexible writing style** - The same crawling API can be adapted to multiple configurations, and each configuration method is very unique.
-- **⏱️ Interval Crawling** - No interval, fixed interval and random interval to generate or avoid high concurrent crawling.
-- **🔄 Failed Retry** - Avoid crawling failure due to short-term problems, and customize the number of retries.
-- **➡️ Proxy Rotation** - Auto-rotate proxies with failure retry, custom error times and HTTP status codes.
-- **👀 Device Fingerprinting** - Zero configuration or custom configuration, avoid fingerprinting to identify and track us from different locations.
-- **🚀 Priority Queue** - According to the priority of a single crawling target, it can be crawled ahead of other targets.
-- **☁️ Crawl SPA** - Crawl SPA (Single Page Application) to generate pre-rendered content (aka "SSR" (Server Side Rendering)).
-- **⚒️ Control Page** - You can submit form, keyboard input, event operation, generate screenshots of the page, etc.
-- **🧾 Capture Record** - Capture and record crawling, and use colored strings to remind in the terminal.
-- **🦾 TypeScript** - Own types, implement complete types through generics.
+- **🤖 AI Assistance** - Powerful AI assistance function makes crawler work more efficient, intelligent and convenient.
+- **🖋️ Flexible writing** - A single crawling API is suitable for multiple configurations, and each configuration method has its own advantages.
+- **⚙️Multiple uses** - Supports crawling dynamic pages, static pages, interface data and file data.
+- **⚒️ Control page** - Crawling dynamic pages supports automated operations, keyboard input, event operations, etc.
+- **👀 Device Fingerprinting** - Zero configuration or custom configuration to avoid fingerprint recognition to identify and track us from different locations.
+- **🔥 Asynchronous Sync** - Asynchronous or synchronous crawling mode without switching crawling API.
+- **⏱️ Interval crawling** - no interval, fixed interval and random interval, determine whether to crawl with high concurrency.
+- **🔄 Failed Retry** - Customize the number of retries to avoid crawling failures due to temporary problems.
+- **➡️ Rotation proxy** - Automatic proxy rotation with failed retries, custom error times and HTTP status codes.
+- **🚀 Priority Queue** - Based on the priority of a single crawl target, it can be crawled ahead of other targets.
+- **🧾 Crawl information** - Controllable crawl information, which will output colored string information in the terminal.
+- **🦾 TypeScript** - Own types and implement complete types through generics.
